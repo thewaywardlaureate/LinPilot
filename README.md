@@ -3,12 +3,12 @@
 LinPilot is a set of scripts that aims to increase productivity (or increase cognitive retardation) for Linux users. It users ollama as a backend to generate answers for a set of queries. Intitially what started of as a wrapper for ollama and fabric turned to this.
 
 ### Features
-+ Extract Article Wisdom (inspired by fabric, this feature allows the user to input a pdf, that is processed via leveraging the langchain library, and then ask queries to a local ollama model)
-+ Summarize (Summarize any file or any text on your clipboard)
-+ Provide Guidance (Helps you out when you find yourself in a ditch)
-+ Ollama Model Selector
-+ Zenity/Rofi/Markdown output
-+ Direct copy to your clipboard
++ [x] Extract Article Wisdom (inspired by fabric, this feature allows the user to input a pdf, that is processed via leveraging the langchain library, and then ask queries to a local ollama model)
++ [x] Summarize (Summarize any file or any text on your clipboard)
++ [x] Provide Guidance (Helps you out when you find yourself in a ditch)
++ [x] Ollama Model Selector
++ [x] Zenity/Rofi/Markdown output
++ [x] Direct copy to your clipboard
 
 ### To-Do List
 
